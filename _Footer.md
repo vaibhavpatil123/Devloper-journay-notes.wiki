@@ -1,0 +1,1 @@
+Winner never stops and quiter never wins
